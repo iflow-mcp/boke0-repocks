@@ -1,9 +1,9 @@
 {
-  "name": "repocks",
+  "name": "@iflow-mcp/boke0-repocks",
   "version": "1.2.1",
   "main": "./dist/mastra/index.js",
   "bin": {
-    "repocks": "./dist/cli.js"
+    "iflow-mcp-boke0-repocks": "./dist/cli.js"
   },
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
@@ -12,7 +12,7 @@
   "keywords": [],
   "author": "",
   "license": "MIT",
-  "description": "",
+  "description": "Transform your Markdown documentation into an intelligent knowledge base with AI-powered search and Q&A capabilities",
   "type": "module",
   "engines": {
     "node": ">=20.9.0"
